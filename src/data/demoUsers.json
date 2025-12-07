@@ -4,7 +4,7 @@
     "bob@demo.local": {},
     "foo@demo.local": {},
     "bar@demo.local": {},
-    "nigel@nigelterry.net": {},
+    "nigel@nigelterry.net": { "role": "manager" },
     "nigel2@nigelterry.net": {}
   }
 }
