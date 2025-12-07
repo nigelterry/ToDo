@@ -2,8 +2,6 @@
   "demoUsers": {
     "alice@demo.local": {},
     "bob@demo.local": {},
-    "foo@demo.local": {},
-    "bar@demo.local": {},
     "nigel@nigelterry.net": { "role": "manager" },
     "nigel2@nigelterry.net": {}
   }
